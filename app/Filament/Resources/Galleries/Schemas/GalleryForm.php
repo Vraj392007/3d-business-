@@ -1,10 +1,10 @@
 <?php
 
-namespace App\Filament\Resources\Services\Schemas;
+namespace App\Filament\Resources\Galleries\Schemas;
 
 use Filament\Schemas\Schema;
 
-class ServiceInfolist
+class GalleryForm
 {
     public static function configure(Schema $schema): Schema
     {
